@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Персональный сайт Bircik — знакомство и изучение IT.">
+
     <title>Bircik | Personal Website</title>
 
     <style>
@@ -111,12 +112,20 @@
             border-radius: 20px;
         }
 
+        .contact {
+            text-align: center;
+        }
+
         footer {
             text-align: center;
             padding: 35px 15px;
             color: #94a3b8;
             margin-top: 40px;
             border-top: 1px solid #263449;
+        }
+
+        footer p + p {
+            margin-top: 8px;
         }
 
         @media (max-width: 600px) {
@@ -148,6 +157,7 @@
         <nav>
             <a href="#about">Обо мне</a>
             <a href="#skills">Навыки</a>
+            <a href="#contact">Контакты</a>
         </nav>
     </header>
 
@@ -158,6 +168,7 @@
     </div>
 
     <main>
+
         <section id="about">
             <h2>Обо мне</h2>
             <p>
@@ -178,10 +189,17 @@
                 <span>Python</span>
             </div>
         </section>
+
+        <section id="contact" class="contact">
+            <h2>Спасибо за посещение!</h2>
+            <p>Это мой первый опубликованный сайт на GitHub Pages.</p>
+        </section>
+
     </main>
 
     <footer>
-        © 2026 Bircik. Мой первый сайт.
+        <p>© 2026 Bircik. Мой первый сайт.</p>
+        <p>Спасибо за посещение моего сайта!</p>
     </footer>
 
 </body>
