@@ -4,59 +4,118 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Мой первый сайт</title>
+
+    <title>Bircik | Мой первый сайт</title>
+
+    <meta name="description" content="Мой первый сайт, созданный с помощью HTML и CSS.">
+
     <style>
-        body {
+        * {
             margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
             font-family: Arial, sans-serif;
             background: #101827;
-            color: white;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
             text-align: center;
         }
 
         header {
-            padding: 80px 20px;
+            padding: 80px 20px 50px;
         }
 
         h1 {
             font-size: 48px;
             color: #60a5fa;
+            margin-bottom: 20px;
         }
 
-        p {
+        header p {
             font-size: 20px;
             color: #cbd5e1;
         }
 
+        main {
+            width: 90%;
+            max-width: 650px;
+            margin: 20px auto;
+        }
+
         .card {
-            max-width: 500px;
-            margin: auto;
-            padding: 30px;
             background: #1e293b;
-            border-radius: 15px;
+            padding: 40px 25px;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 19px;
+            line-height: 1.7;
         }
 
         footer {
-            margin-top: 80px;
-            padding: 20px;
+            margin-top: auto;
+            padding: 30px 20px;
             color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding-top: 60px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            header p {
+                font-size: 17px;
+            }
+
+            .card {
+                padding: 30px 20px;
+            }
         }
     </style>
 </head>
+
 <body>
+
     <header>
         <h1>Привет! Я Bircik</h1>
         <p>Это мой первый сайт на GitHub Pages.</p>
     </header>
 
-    <div class="card">
-        <h2>Обо мне</h2>
-        <p>Я изучаю программирование и веб-разработку.</p>
-        <p>Этот сайт создан с помощью HTML и CSS.</p>
-    </div>
+    <main>
+        <section class="card">
+            <h2>Обо мне</h2>
+
+            <p>
+                Я изучаю программирование
+                и веб-разработку.
+            </p>
+
+            <p>
+                Этот сайт создан с помощью HTML и CSS.
+            </p>
+        </section>
+    </main>
 
     <footer>
-        © 2026 Bircik
+        <p>© 2026 Bircik. Мой первый сайт.</p>
     </footer>
+
 </body>
 </html>
